@@ -37,9 +37,9 @@ I focus on clean code and efficient solutions across these languages:
 Interested in collaborating? Feel free to contact me on any of the platforms below:
 
 <p align="left">
-  <a href="https://discord.gg/" target="_blank"><img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://instagram.com/" target="_blank"><img src="https://img.shields.io/badge/Follow_On_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="mailto:email@email.cz"><img src="https://img.shields.io/badge/Send_Me_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://discord.gg/dzM7m2gZH4" target="_blank"><img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.instagram.com/bublajz27/" target="_blank"><img src="https://img.shields.io/badge/Follow_On_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="mailto:bublajz27@gmail.com"><img src="https://img.shields.io/badge/Send_Me_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
